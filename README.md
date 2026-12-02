@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Facteus provides decision‑grade economic intelligence by aggregating anonymized U.S. consumer transaction data from credit and debit cards and point‑of‑sale systems. Founded in 2010 and rebranded from ARM Insight in 2020, it serves investors, businesses, agencies, and AI platforms with real‑time insights for market analysis, forecasting, and audience targeting. The company emphasizes privacy, anonymization at source, and compliance with data‑broker regulations.
+Facteus provides verified consumer transaction data to investors, businesses, and agencies, enabling data-driven decisions through alternative data insights. Their platform aggregates purchase-based audience information, offering products such as Beacon, Spectrum, Chroma, Acuity, and Beam to deliver market signals, competitive intelligence, and performance benchmarking across industries.
 
-**Areas:** Transaction Data · Consumer Spend · Market Intelligence · Forecasting · Audience Targeting · Competitive Intelligence
+**Areas:** Company · Data · Finance · Analytics · Alternative-Data · Marketing
 
 ## Facteus on APIs.io
 
 Everything profiled for Facteus is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/facteus/](https://apis.io/providers/facteus/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Facteus API](https://apis.io/apis/facteus/facteus-api/) — Facteus provides a data platform but no public machine‑readable API contract was found.
 
 ### Published properties
 
@@ -94,11 +98,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.7** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 13.6** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 14.3 |
